@@ -34,7 +34,7 @@ I am a final-year Undergraduate Student at Pandit Deendayal Energy University, p
   <tr align="center">
     <td><a href="https://pinterest.com/https://in.pinterest.com/rohanmatre11/"><img src="https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white" /></a></td>
     <td><a href="https://reddit.com/user/https://www.reddit.com/user/rohanmatre11"><img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white" /></a></td>
-    <td><a href="https://twitter.com/https://twitter.com/RohanMatre"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=twitter&logoColor=white" /></a></td>
+    <td><a href="https://twitter.com/https://twitter.com/RohanMatre"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white" /></a></td>
     <td><a href="https://codepen.io/https://codepen.io/rohanmatre"><img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white" /></a></td>
   </tr>
 </table>
