@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="40px">, I'm Rohan Matre :man_technologist:</h1>
 
-<h3 align="center">A Passionate Software Engineer from India🇮🇳</h3>
+<h3 align="center">DevOps Engineer at IQ Infinite Technologies | AWS, Terraform, Kubernetes, Docker &amp; CI/CD</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rohanmatre&label=Profile%20views&color=0e75b6&style=flat" alt="rohanmatre" /> </p>
 
@@ -12,11 +12,11 @@
 <img src="https://github.com/samujjwaal/samujjwaal/raw/master/etc/coffee.png" align="right" height="450" />
 
 # 💫 About Me:
-I am a final-year Undergraduate Student at Pandit Deendayal Energy University, pursuing a Bachelors in Computer Science, who is passionate about Data Science :bar_chart:, Pythonic programming :snake:, and open source :octocat:. I love to learn and contribute in any and every possible way.
+I’m a DevOps Engineer at IQ Infinite Technologies, focused on Linux operations, cloud infrastructure, and CI/CD automation. My hands-on experience includes AWS, Terraform, Docker, Kubernetes, GitHub Actions, and GitLab CI/CD, with a focus on reliable deployments and observability.
 
-- 🌱 I’m currently learning Machine Learning and Functional programming.
-- 👯 I’m looking to collaborate on any Software engineering project which seems interesting or useful.
-- 💬 Talk to me about if Earth actually is flat, would headlights work at light speed, and everything in between.
+- 🌱 In my current role, I work with Linux administration, Bash automation for S3 uploads, scheduled cron jobs, GitLab CI/CD, Docker runners, and self-hosted CI runners.
+- 👯 At eInfochips, I built a DevOps pipeline for the OpenTelemetry Astronomy Shop using AWS, Terraform, Docker, Kubernetes, and CI/CD, reducing deployment time by 60% and improving observability.
+- 💬 At Upteky Solutions, I built and deployed a Docker-based CRM system for 15+ employees and set up GitHub Actions CI/CD, reducing manual deployment time by 65%.
 - 📫 How to reach me: **rohanmatre07@gmail.com**
 - 😄 Pronouns: [He/Him](https://www.mypronouns.org/he-him)
 - 👾 Fun fact: Everything that has been or could be written/said already exists in the [Library of Babel](https://libraryofbabel.info/)
